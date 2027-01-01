@@ -1,0 +1,323 @@
+{
+  "python": "3.13.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "files": [
+    {
+      "name": "01-sample",
+      "t": 5,
+      "sum_n": 15,
+      "python_seconds": 0.1176,
+      "cpp_seconds": 0.0734,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "02-boundaries",
+      "t": 39,
+      "sum_n": 250,
+      "python_seconds": 0.1186,
+      "cpp_seconds": 0.0276,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "03-exhaustive",
+      "t": 1092,
+      "sum_n": 3887,
+      "python_seconds": 0.1128,
+      "cpp_seconds": 0.0285,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "04-all-zero",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.177,
+      "cpp_seconds": 0.0529,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "05-equal-odd",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.1972,
+      "cpp_seconds": 0.0709,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "06-equal-even",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.1946,
+      "cpp_seconds": 0.0562,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "07-random-even",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.9423,
+      "cpp_seconds": 0.0586,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "08-random-odd",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.9658,
+      "cpp_seconds": 0.0522,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "09-last-odd",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.1741,
+      "cpp_seconds": 0.0574,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "10-middle-odd",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.167,
+      "cpp_seconds": 0.0576,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "11-max-t-full-n",
+      "t": 10000,
+      "sum_n": 200000,
+      "python_seconds": 0.6324,
+      "cpp_seconds": 0.082,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "12-few-values",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.2866,
+      "cpp_seconds": 0.0565,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "13-powers",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.7948,
+      "cpp_seconds": 0.0526,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "14-near-max-even",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.4495,
+      "cpp_seconds": 0.069,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "15-near-max-odd",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.4513,
+      "cpp_seconds": 0.0576,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "16-sorted-even",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.6298,
+      "cpp_seconds": 0.0521,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "17-sorted-odd",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.5778,
+      "cpp_seconds": 0.0544,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "18-reversed-even",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.6103,
+      "cpp_seconds": 0.0628,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "19-alternating",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 0.1515,
+      "cpp_seconds": 0.0542,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "20-power-boundaries",
+      "t": 87,
+      "sum_n": 319,
+      "python_seconds": 0.0999,
+      "cpp_seconds": 0.027,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "21-medium-random",
+      "t": 1000,
+      "sum_n": 200000,
+      "python_seconds": 1.6844,
+      "cpp_seconds": 0.0717,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "22-variable-random",
+      "t": 92,
+      "sum_n": 200000,
+      "python_seconds": 0.8287,
+      "cpp_seconds": 0.0606,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "23-max-t-tiny",
+      "t": 10000,
+      "sum_n": 19999,
+      "python_seconds": 0.1528,
+      "cpp_seconds": 0.0807,
+      "both_solutions_both_checkers": "passed"
+    },
+    {
+      "name": "24-bit-patterns",
+      "t": 1,
+      "sum_n": 200000,
+      "python_seconds": 1.0647,
+      "cpp_seconds": 0.0658,
+      "both_solutions_both_checkers": "passed"
+    }
+  ],
+  "status": "passed",
+  "input_files": 24,
+  "total_cases": 22331,
+  "total_elements": 3824470,
+  "max_python_operations": 30,
+  "brute_force_states": 1092,
+  "brute_force_reachable": 154,
+  "checker_regressions": 105,
+  "invalid_input_regressions": 8,
+  "mutations": [
+    {
+      "mutant": "always_impossible",
+      "killed": true,
+      "counterexample": [
+        0
+      ]
+    },
+    {
+      "mutant": "always_zero_steps",
+      "killed": true,
+      "counterexample": [
+        1
+      ]
+    },
+    {
+      "mutant": "sum_parity",
+      "killed": true,
+      "counterexample": [
+        1
+      ]
+    },
+    {
+      "mutant": "reject_odd",
+      "killed": true,
+      "counterexample": [
+        1
+      ]
+    },
+    {
+      "mutant": "reject_zero",
+      "killed": true,
+      "counterexample": [
+        0
+      ]
+    },
+    {
+      "mutant": "endpoints_only",
+      "killed": true,
+      "counterexample": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "mutant": "equal_zero_steps",
+      "killed": true,
+      "counterexample": [
+        1
+      ]
+    },
+    {
+      "mutant": "only_29_steps",
+      "killed": true,
+      "counterexample": [
+        0,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768,
+        65536,
+        131072,
+        262144,
+        524288,
+        1048576,
+        2097152,
+        4194304,
+        8388608,
+        16777216,
+        33554432,
+        67108864,
+        134217728,
+        268435456,
+        536870912
+      ]
+    },
+    {
+      "mutant": "mean",
+      "killed": true,
+      "counterexample": [
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "mutant": "maximum",
+      "killed": true,
+      "counterexample": [
+        0,
+        2
+      ]
+    },
+    {
+      "mutant": "no_absolute_value",
+      "killed": true,
+      "counterexample": [
+        0,
+        2
+      ]
+    }
+  ],
+  "sample_output": "passed",
+  "max_python_seconds": 1.6844
+}

@@ -1,0 +1,245 @@
+{
+  "seed": 19910020261114,
+  "files": [
+    {
+      "name": "01-sample",
+      "purpose": "题面样例；全零、单点、可行与无解",
+      "t": 5,
+      "sum_n": 15,
+      "max_n": 4,
+      "solvable": 4,
+      "input_sha256": "25fa8519ab3bb759680956c9a8834239db20ad219192a872f2e5f861c9c88a39",
+      "answer_sha256": "f4ccc167ba97af8e0e02acb24209a3c17c5b70988887728882ccd4beb5bf144d"
+    },
+    {
+      "name": "02-boundaries",
+      "purpose": "奇偶性、常数、端点、全奇数和长构造的定向边界",
+      "t": 39,
+      "sum_n": 250,
+      "max_n": 101,
+      "solvable": 34,
+      "input_sha256": "c4d79f9e91b522b2cb901fe7de27919f0c3a63d2bfc5a84928f70cd61175662e",
+      "answer_sha256": "1bd1c2358d3aaef7ea302dd16d8c65dda26b45925a3083c011378026ac912dbe"
+    },
+    {
+      "name": "03-exhaustive",
+      "purpose": "0 到 12 内、至多四种不同坐标的全部组合",
+      "t": 1092,
+      "sum_n": 3887,
+      "max_n": 4,
+      "solvable": 154,
+      "input_sha256": "258fcbb1a5af0eb1b13dbca0b4414a018f625fe2a09189802eca26443e352b13",
+      "answer_sha256": "410ac05558ad95a95354abe42a0bb0c03b3d685d5e0ec7429155667050c1c0f3"
+    },
+    {
+      "name": "04-all-zero",
+      "purpose": "最大 n，全零",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "4623f395a4258a44257b52317b18836dbe920947b164a5e94e35aa9617faf2ad",
+      "answer_sha256": "74d01a0c051c963d9a9b8ab9dbeab1723f0ad8534ea9fa6a942f358d7fa011b4"
+    },
+    {
+      "name": "05-equal-odd",
+      "purpose": "最大 n，全部等于最大奇数",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "a7243270127b46832ce824ed9f63edaeb899c964b250fb25efa0336c1cbcf6ff",
+      "answer_sha256": "a0604cf694d741b5f9c91472a6aac8df74bb1b3400b45d6c774bf0780de02613"
+    },
+    {
+      "name": "06-equal-even",
+      "purpose": "最大 n，全部等于上界",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "66795b9fb085298b3e0ae767748d669c8c9af4d9ace405aea903849aad731491",
+      "answer_sha256": "e1799a325686d59e370ceb604fe5cfc38e5622b46fc9ebef2847feff47334f2a"
+    },
+    {
+      "name": "07-random-even",
+      "purpose": "最大 n，全范围随机偶数",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "536d627eca3abfe059e44978b8ab82941e8bf2fa6714157bbd7599ca30bf4d69",
+      "answer_sha256": "1e00dfbe0eb736d06b85a9bc5e8514c16359ca05637d4b44ac8ac773d5fbfab5"
+    },
+    {
+      "name": "08-random-odd",
+      "purpose": "最大 n，全范围随机奇数",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "d03fc878637e11ffdd088c035218fffd8e69a8bcec2c4c1f2606fa4baeb9836b",
+      "answer_sha256": "6df8e64c3fb1840af8e05271603c2b0a68aa01988fd10f5fee27723772dbdd3c"
+    },
+    {
+      "name": "09-last-odd",
+      "purpose": "最大 n，只有最后一个元素异奇偶",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 0,
+      "input_sha256": "a6d1f8069497a9f6d00b6aba45c1a02c0d708b666c763f4cb73b4ffef54af972",
+      "answer_sha256": "ee3aa64bb94a50845d5024cd4bd20202a4567aed5cd5328c0d97e9920775fc28"
+    },
+    {
+      "name": "10-middle-odd",
+      "purpose": "最大 n，首尾同奇偶但中间藏一个奇数",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 0,
+      "input_sha256": "a6639b13fe3db971e68513d9ce3c4205b852040cc6309db56455cff67d2d0a87",
+      "answer_sha256": "ee3aa64bb94a50845d5024cd4bd20202a4567aed5cd5328c0d97e9920775fc28"
+    },
+    {
+      "name": "11-max-t-full-n",
+      "purpose": "最大 t 且总 n 达到上限，穿插全零与无解",
+      "t": 10000,
+      "sum_n": 200000,
+      "max_n": 20,
+      "solvable": 7693,
+      "input_sha256": "877a3ab071010b379af83d33385c3e8b58f79f815c45ab2578796e320be8e881",
+      "answer_sha256": "e1e865c036f85e94b4915708f934d4881201ddb4a05646d585c25f68f99b028e"
+    },
+    {
+      "name": "12-few-values",
+      "purpose": "最大 n，大量重复和少数分离坐标",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "39d5dcd4675d35f8b5c4571f7024d881d48bcf584ae9b3d53eb3d608625aa9c0",
+      "answer_sha256": "ac5a9869f400065ebae61ce3cee7dac18b00fa4bc1b5bfcd5dbead8645fce8a2"
+    },
+    {
+      "name": "13-powers",
+      "purpose": "最大 n，多种二进制尺度，防过早终止",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "89bc6eb9963c5a9c7abccde205fe710c471a1eb9e2cb93fbd50545d712758b6c",
+      "answer_sha256": "ff04b81fd59983f0db95949dbfa3bac96196bcfa7cc1a6db666a40f45c0612c4"
+    },
+    {
+      "name": "14-near-max-even",
+      "purpose": "最大 n，靠近上界且间隔很小的偶数",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "39516f9d94fe3eb38713a40b3a71843eb832f48109c9a41972d0d65f32ea4a20",
+      "answer_sha256": "36cc8b1079c44d97093072762c4f4ffd4b2f89b4e1f46a5b1db97eebbd393022"
+    },
+    {
+      "name": "15-near-max-odd",
+      "purpose": "最大 n，靠近上界且间隔很小的奇数",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "b18812806a72aea2e21aeda3d7c584d2994dfe17b5770c99aaaa571a7042e0d2",
+      "answer_sha256": "36e4344ca6434f3d9b1a126bfe9462c337a60ace3fe1817268460ae287155f22"
+    },
+    {
+      "name": "16-sorted-even",
+      "purpose": "最大 n，密集严格递增偶数",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "91e116cbf7eadaf740d419981c6e5cb80c53e48875444024ec86b80280f0465a",
+      "answer_sha256": "0f531a82ab5f2e634fa3057507df3b642114ff4a4f7a4146d189f14cfee425f2"
+    },
+    {
+      "name": "17-sorted-odd",
+      "purpose": "最大 n，密集严格递增奇数",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "a6ee3ed5ac06ee6b575502e2158f1de3b1af50ccb3ca7dc2ae671fc09de28d82",
+      "answer_sha256": "8c823841db0fdbf252b8a05f1b9d447de391c4862406c30364d05c81dedd80c1"
+    },
+    {
+      "name": "18-reversed-even",
+      "purpose": "最大 n，严格递减并跨越大范围",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "e4f52770577dbdf7185c42b9093ed946454c6362addceb72d6cf091509bc3987",
+      "answer_sha256": "086cadb8cac8f4df5b17daeda7e1e86d3196bed32bebb5df79a537b4cc39927e"
+    },
+    {
+      "name": "19-alternating",
+      "purpose": "最大 n，奇偶交替",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 0,
+      "input_sha256": "b45eb19e00a03ce21cd49ea72ba67361b600997b57e3eb7c4f99602b70b93f14",
+      "answer_sha256": "ee3aa64bb94a50845d5024cd4bd20202a4567aed5cd5328c0d97e9920775fc28"
+    },
+    {
+      "name": "20-power-boundaries",
+      "purpose": "2 的幂附近的奇偶与取整边界",
+      "t": 87,
+      "sum_n": 319,
+      "max_n": 4,
+      "solvable": 58,
+      "input_sha256": "b8307bddcfc1d509d42e53800eee6ae21938fc4600560dc06515039f1871ff3b",
+      "answer_sha256": "c28dff06a933edbbb2fa8d9a570fae5df6c250a4f9b0ead1a7153a34094a5f0e"
+    },
+    {
+      "name": "21-medium-random",
+      "purpose": "1000 个中等测试，可行和无解混合",
+      "t": 1000,
+      "sum_n": 200000,
+      "max_n": 200,
+      "solvable": 800,
+      "input_sha256": "7ea070814440ef408dca0da59262027ec2a28dddf5c89ada718ded8c1f96c8d9",
+      "answer_sha256": "9bab97a1bc5184278f4f1053c479a0d5c095cfbb0902bf670f5ee437216a4f64"
+    },
+    {
+      "name": "22-variable-random",
+      "purpose": "不同长度的随机测试，总 n 达到上限",
+      "t": 92,
+      "sum_n": 200000,
+      "max_n": 4822,
+      "solvable": 73,
+      "input_sha256": "45ac12298bd0eec9efbba5417e5ae1eaaab9ce952802ad5353ed314091191524",
+      "answer_sha256": "ab98337aaf89aa8b0796f628145cda26fec70c6d513032a073f482a3eccaffb6"
+    },
+    {
+      "name": "23-max-t-tiny",
+      "purpose": "最大 t，大量单点和微型测试，检查多测解析",
+      "t": 10000,
+      "sum_n": 19999,
+      "max_n": 3,
+      "solvable": 9394,
+      "input_sha256": "1ac6671f8be23fe34b99248adb13aa28d799a78084ed53490614ce4ee50dac0f",
+      "answer_sha256": "59a5b4f013ac7fb277efdd53943ba7e836b617337c83f0671c102534a12ee95d"
+    },
+    {
+      "name": "24-bit-patterns",
+      "purpose": "最大 n，确定性的低位与高位混合模式",
+      "t": 1,
+      "sum_n": 200000,
+      "max_n": 200000,
+      "solvable": 1,
+      "input_sha256": "a4a11f54beed31b4592c985028202766cbbeb9623d7f9be6408f09f7112b2c58",
+      "answer_sha256": "bcb118154d915fc0790f9351b796c5c2cc57a39fdca6855f1139cf16a46c0b0a"
+    }
+  ]
+}
